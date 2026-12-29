@@ -73,7 +73,8 @@ Every plugin stays free and MIT licensed. Ready-to-drop companion starter vaults
 - [Canvas Visual Thinking Studio](https://voidvera.com/starter-vaults/) with JSON Canvas 1.0 architecture, keynote, and mindmap boards
 - [Engineering and DevOps Command Vault](https://voidvera.com/starter-vaults/) with `.base` views for incidents, ADRs, runbooks, services, and postmortems
 - [Solo Agency Operations Vault](https://voidvera.com/starter-vaults/) with `.base` views for clients, retainers, deliverables, invoices, and time logs
-- [20 Practical Obsidian Guides](https://voidvera.com/guides/) covering Bases workflows, JSON Canvas systems, academic BibTeX, and 10,000-note vault hygiene
+
+Read all [20 Practical Obsidian Guides](https://voidvera.com/guides/) covering Bases workflows, JSON Canvas systems, academic BibTeX, and 10,000-note vault hygiene.
 
 ## Quick beta testing with BRAT
 

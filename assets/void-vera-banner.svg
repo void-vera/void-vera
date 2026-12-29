@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Void Vera Obsidian Plugin Studio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#11151E"/>
+      <stop offset="100%" stop-color="#0B131B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2997FF"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="17" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+
+  <!-- Obsidian Knowledge Graph Constellation (Right Side) -->
+  <g stroke="rgba(41,151,255,0.28)" stroke-width="1.5">
+    <line x1="840" y1="78" x2="960" y2="132"/>
+    <line x1="960" y1="132" x2="1095" y2="76"/>
+    <line x1="960" y1="132" x2="1068" y2="204"/>
+    <line x1="840" y1="78" x2="878" y2="206"/>
+    <line x1="878" y1="206" x2="1068" y2="204"/>
+    <line x1="960" y1="132" x2="878" y2="206"/>
+    <line x1="760" y1="148" x2="840" y2="78"/>
+    <line x1="760" y1="148" x2="878" y2="206"/>
+  </g>
+  <g>
+    <circle cx="960" cy="132" r="10" fill="#2997FF"/>
+    <circle cx="960" cy="132" r="18" fill="none" stroke="rgba(41,151,255,0.35)" stroke-width="1.5"/>
+    <circle cx="840" cy="78" r="6" fill="#34D399"/>
+    <circle cx="1095" cy="76" r="6" fill="#34D399"/>
+    <circle cx="1068" cy="204" r="7" fill="#FFD43B"/>
+    <circle cx="878" cy="206" r="5" fill="#A1A1A6"/>
+    <circle cx="760" cy="148" r="5" fill="#A1A1A6"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8B96A8">
+    <text x="976" y="128" fill="#F5F5F7" font-weight="600">voidvera.base</text>
+    <text x="814" y="64">00-Bases</text>
+    <text x="1068" y="62">01-Canvas</text>
+    <text x="1050" y="226">02-BibTeX</text>
+    <text x="844" y="228">03-Hygiene</text>
+  </g>
+
+  <!-- Left Typography Block -->
+  <text x="52" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#34D399" font-weight="600" letter-spacing="1.2">OBSIDIAN PLUGIN STUDIO · LINUX CDP VERIFIED</text>
+  <text x="52" y="132" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="54" font-weight="700" fill="#F5F5F7" letter-spacing="-1.5">void-vera</text>
+  <rect x="52" y="148" width="180" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="52" y="186" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="18" fill="#C3CCD9">Small, local-first TypeScript plugins engineered to disappear inside Obsidian.</text>
+
+  <!-- Bottom Metric Chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <rect x="52" y="210" width="150" height="32" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="68" y="230" fill="#F5F5F7">43+ plugins E2E</text>
+
+    <rect x="214" y="210" width="142" height="32" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="230" y="230" fill="#34D399">13.3 KB avg JS</text>
+
+    <rect x="368" y="210" width="150" height="32" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="384" y="230" fill="#2997FF">0 bytes telemetry</text>
+
+    <rect x="530" y="210" width="152" height="32" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="546" y="230" fill="#FFD43B">voidvera.com</text>
+  </g>
+</svg>

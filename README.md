@@ -3,32 +3,53 @@
 ```yaml
 ---
 handle: void-vera
-website: https://voidvera.com
+website: http://voidvera.com
 sponsors: https://github.com/sponsors/void-vera
 license: MIT
-verified_catalog: 43
-avg_bundle_kb: 13.3
+verified_catalog: 84
+e2e_commands_verified: 267
+depth_audit_avg: 100.0
+avg_bundle_kb: 25.2
 telemetry_bytes: 0
 is_desktop_only: false
 qa_runtime: obsidian-v1.16.2-ubuntu-cdp
 ---
 ```
 
-I build fast, local-first TypeScript plugins for Obsidian and verify every single command inside a real Obsidian `v1.16.2` desktop build on Ubuntu Linux before creating a release tag. Most of my nights go into `.base` filter compilers, JSON Canvas geometry, BibTeX citation graphs, and keeping `onload()` latency low on 10,000-note vaults.
+I build fast, local-first TypeScript plugins for Obsidian and test every command inside a real Obsidian `v1.16.2` desktop build on Ubuntu Linux before tagging a release. Most of my nights go into `.base` filter and formula engines, JSON Canvas geometry, BibTeX and academic manuscript tooling, and keeping `onload()` latency low on 10,000-note vaults.
 
-Browse the full 51-page directory, stack footprint calculator, and companion starter vaults at [voidvera.com](https://voidvera.com).
+Browse the full 99-page directory, 10 practical workflow guides, and 3 companion starter vaults at [voidvera.com](http://voidvera.com).
 
 ## Visual preview of featured builds
 
-| Bases Milestone Roadmap (`v1.0.0` live) | Bases Formula Inspector (next in 72h) |
+| Bases Milestone Roadmap (`v1.0.0` live) | Bases Gantt Timeline (queued) |
 | --- | --- |
-| [![Bases Milestone Roadmap](https://voidvera.com/assets/previews/bases-milestone-roadmap.png)](https://github.com/void-vera/bases-milestone-roadmap) | [![Bases Formula Inspector](https://voidvera.com/assets/previews/bases-formula-inspector.png)](https://voidvera.com/plugins/bases-formula-inspector/) |
-| `18.0 KB` minified · `98` behavioral assertions · Mobile and Desktop | `17.9 KB` minified · `47` behavioral assertions · Mobile and Desktop |
+| [![Bases Milestone Roadmap preview showing quarterly project milestones and slip alerts](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/bases-milestone-roadmap.png)](https://github.com/void-vera/bases-milestone-roadmap) | [![Bases Gantt Timeline preview showing horizontal timeline bars and Mermaid export](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/bases-gantt-timeline.png)](http://voidvera.com/plugins/bases-gantt-timeline/) |
+| Renders quarterly milestone strips, progress percentages, and overdue slip alerts from `.base` project tables. `18.0 KB` minified, `98` behavioral assertions, mobile and desktop safe. | Builds interactive Gantt bar timelines from frontmatter start and due dates with dependency slip warnings and Mermaid `gantt` export. `29.6 KB` minified, `113` behavioral assertions. |
 
-| Canvas Slide Presenter (queued) | Academic Citation Graph (queued) |
+| Bases OKR Tracker (queued) | Bases Risk Register (queued) |
 | --- | --- |
-| [![Canvas Slide Presenter](https://voidvera.com/assets/previews/canvas-slide-presenter.png)](https://voidvera.com/plugins/canvas-slide-presenter/) | [![Academic Citation Graph](https://voidvera.com/assets/previews/academic-citation-graph.png)](https://voidvera.com/plugins/academic-citation-graph/) |
-| `21.0 KB` minified · `84` behavioral assertions · Mobile and Desktop | `18.4 KB` minified · `86` behavioral assertions · Mobile and Desktop |
+| [![Bases OKR Tracker preview showing weighted Objectives and Key Results pacing](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/bases-okr-tracker.png)](http://voidvera.com/plugins/bases-okr-tracker/) | [![Bases Risk Register preview showing a 5x5 likelihood and impact risk heatmap](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/bases-risk-register.png)](http://voidvera.com/plugins/bases-risk-register/) |
+| Rolls up weighted Objectives, Key Results, confidence scores, and quarter pacing across `.base` goal notes. `29.4 KB` minified, `108` behavioral assertions. | Scores inherent versus residual project risks on an interactive 5x5 heatmap matrix with overdue mitigation alerts. `29.6 KB` minified, `194` behavioral assertions. |
+
+| Academic Citation Graph (queued) | Academic Manuscript Linter (queued) |
+| --- | --- |
+| [![Academic Citation Graph preview showing local BibTeX citation network metrics](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/academic-citation-graph.png)](http://voidvera.com/plugins/academic-citation-graph/) | [![Academic Manuscript Linter preview showing figure numbering and section word budgets](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/academic-manuscript-linter.png)](http://voidvera.com/plugins/academic-manuscript-linter/) |
+| Maps local literature citations, central papers, and isolated references directly from CSL-YAML and `.bib` files without cloud APIs. `18.4 KB` minified, `86` behavioral assertions. | Audits figure and table numbering, uncited quantitative claims, passive voice hotspots, and IMRaD word budgets before submission. `29.8 KB` minified, `91` behavioral assertions. |
+
+| Canvas Architecture Linter (queued) | Canvas Wireframe Export (queued) |
+| --- | --- |
+| [![Canvas Architecture Linter preview showing service cycle and single point of failure checks](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/canvas-architecture-linter.png)](http://voidvera.com/plugins/canvas-architecture-linter/) | [![Canvas Wireframe Export preview showing UI component spec and accessibility audit](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/canvas-wireframe-export.png)](http://voidvera.com/plugins/canvas-wireframe-export/) |
+| Checks JSON Canvas system diagrams for cyclic service dependencies, layer boundary breaks, and single points of failure with Mermaid export. `29.9 KB` minified, `123` behavioral assertions. | Turns JSON Canvas UI wireframe boards into Markdown component specs, tap-target accessibility checks, and semantic HTML5 skeletons. `29.5 KB` minified, `120` behavioral assertions. |
+
+## Catalog breakdown across 84 verified plugins
+
+| Vertical | Staged count | Highlighted workflows |
+| --- | --- | --- |
+| Obsidian Bases | 36 plugins | Roadmaps, Gantt timelines, OKRs, sprint velocity, CRM pipelines, invoice ledgers, risk heatmaps, cashflow forecasts |
+| JSON Canvas | 14 plugins | Architecture linting, decision trees, critical-path flow metrics, timeline mapping, slide decks, wireframe specs |
+| Academic and Research | 11 plugins | Citation graphs, literature synthesis matrices, manuscript linting, peer review logs, grant budgets, ML experiment tracking |
+| Vault and Markdown Hygiene | 23 plugins | Frontmatter schema linting, link rot guards, orphan media radar, table formulas, heading hierarchy, Zettelkasten density |
 
 ## How every plugin is engineered
 
@@ -39,7 +60,16 @@ Browse the full 51-page directory, stack footprint calculator, and companion sta
 | Mobile parity | `isDesktopOnly: false` and zero Node built-ins | Identical `main.js` runs on iOS, Android, macOS, Linux, and Windows |
 | Theme CSS | Scoped plugin prefixes with Obsidian CSS variables only | Works across default, Minimal, Things, and light or dark themes |
 | Review lint | `eslint-plugin-obsidianmd --max-warnings 0` | Zero `innerHTML`, zero `eval`, zero global `app`, sentence-case UI copy |
-| Runtime E2E | Real Obsidian `v1.16.2` over CDP | Every command runs against fixture notes with zero console errors |
+| Runtime E2E | Real Obsidian `v1.16.2` over CDP | All 267 commands run against fixture notes with zero console errors |
+
+## Companion starter vaults and guides
+
+Every plugin stays free and MIT licensed. Ready-to-drop companion starter vaults and practical Markdown guides live on [voidvera.com](http://voidvera.com):
+
+- [Obsidian Bases Command OS](http://voidvera.com/starter-vaults/) with pre-wired `.base` views for projects, OKRs, sprints, CRM deals, and invoices
+- [Academic Research Citation Vault](http://voidvera.com/starter-vaults/) with CSL-YAML literature notes, BibTeX references, and manuscript templates
+- [Canvas Visual Thinking Studio](http://voidvera.com/starter-vaults/) with JSON Canvas 1.0 architecture, keynote, and mindmap boards
+- [10 Practical Obsidian Guides](http://voidvera.com/guides/) covering Bases workflows, JSON Canvas systems, academic BibTeX, and 10,000-note vault hygiene
 
 ## Quick beta testing with BRAT
 
@@ -51,5 +81,5 @@ https://github.com/void-vera/bases-milestone-roadmap
 
 ## Links
 
-- Full 43-plugin catalog, guides, and companion starter vaults at [voidvera.com](https://voidvera.com)
+- Full 84-plugin catalog, guides, and companion starter vaults at [voidvera.com](http://voidvera.com)
 - Support open-source MIT maintenance via [GitHub Sponsors](https://github.com/sponsors/void-vera)

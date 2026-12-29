@@ -1,15 +1,17 @@
 ![void-vera Obsidian Plugin Studio](assets/void-vera-banner.svg)
 
+<p align="center"><img src="./avatar.png" alt="Void Vera Studio obsidian prism emblem" width="84" height="84" /></p>
+
 ```yaml
 ---
 handle: void-vera
 website: https://voidvera.com
 sponsors: https://github.com/sponsors/void-vera
 license: MIT
-verified_catalog: 84
-e2e_commands_verified: 267
+verified_catalog: 120
+e2e_commands_verified: 375
 depth_audit_avg: 100.0
-avg_bundle_kb: 25.2
+avg_bundle_kb: 25.4
 telemetry_bytes: 0
 is_desktop_only: false
 qa_runtime: obsidian-v1.16.2-ubuntu-cdp
@@ -18,7 +20,7 @@ qa_runtime: obsidian-v1.16.2-ubuntu-cdp
 
 I build fast, local-first TypeScript plugins for Obsidian and test every command inside a real Obsidian `v1.16.2` desktop build on Ubuntu Linux before tagging a release. Most of my nights go into `.base` filter and formula engines, JSON Canvas geometry, BibTeX and academic manuscript tooling, and keeping `onload()` latency low on 10,000-note vaults.
 
-Browse the full 99-page directory, 10 practical workflow guides, and 3 companion starter vaults at [voidvera.com](https://voidvera.com).
+Browse the full 149-page HTTPS directory, 20 practical workflow guides, 4 vertical hubs, and 5 companion starter vaults at [voidvera.com](https://voidvera.com).
 
 ## Visual preview of featured builds
 
@@ -42,14 +44,14 @@ Browse the full 99-page directory, 10 practical workflow guides, and 3 companion
 | [![Canvas Architecture Linter preview showing service cycle and single point of failure checks](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/canvas-architecture-linter.png)](https://voidvera.com/plugins/canvas-architecture-linter/) | [![Canvas Wireframe Export preview showing UI component spec and accessibility audit](https://raw.githubusercontent.com/void-vera/void-vera.github.io/main/assets/previews/canvas-wireframe-export.png)](https://voidvera.com/plugins/canvas-wireframe-export/) |
 | Checks JSON Canvas system diagrams for cyclic service dependencies, layer boundary breaks, and single points of failure with Mermaid export. `29.9 KB` minified, `123` behavioral assertions. | Turns JSON Canvas UI wireframe boards into Markdown component specs, tap-target accessibility checks, and semantic HTML5 skeletons. `29.5 KB` minified, `120` behavioral assertions. |
 
-## Catalog breakdown across 84 verified plugins
+## Catalog breakdown across 120 verified plugins
 
 | Vertical | Staged count | Highlighted workflows |
 | --- | --- | --- |
-| Obsidian Bases | 36 plugins | Roadmaps, Gantt timelines, OKRs, sprint velocity, CRM pipelines, invoice ledgers, risk heatmaps, cashflow forecasts |
-| JSON Canvas | 14 plugins | Architecture linting, decision trees, critical-path flow metrics, timeline mapping, slide decks, wireframe specs |
-| Academic and Research | 11 plugins | Citation graphs, literature synthesis matrices, manuscript linting, peer review logs, grant budgets, ML experiment tracking |
-| Vault and Markdown Hygiene | 23 plugins | Frontmatter schema linting, link rot guards, orphan media radar, table formulas, heading hierarchy, Zettelkasten density |
+| Obsidian Bases | 56 plugins | Roadmaps, Gantt timelines, OKRs, sprint velocity, CRM pipelines, invoice ledgers, risk heatmaps, cashflow forecasts |
+| JSON Canvas | 19 plugins | Architecture linting, decision trees, critical-path flow metrics, timeline mapping, slide decks, wireframe specs |
+| Academic and Research | 18 plugins | Citation graphs, literature synthesis matrices, manuscript linting, peer review logs, grant budgets, ML experiment tracking |
+| Vault and Markdown Hygiene | 27 plugins | Frontmatter schema linting, link rot guards, orphan media radar, table formulas, heading hierarchy, Zettelkasten density |
 
 ## How every plugin is engineered
 
@@ -60,7 +62,7 @@ Browse the full 99-page directory, 10 practical workflow guides, and 3 companion
 | Mobile parity | `isDesktopOnly: false` and zero Node built-ins | Identical `main.js` runs on iOS, Android, macOS, Linux, and Windows |
 | Theme CSS | Scoped plugin prefixes with Obsidian CSS variables only | Works across default, Minimal, Things, and light or dark themes |
 | Review lint | `eslint-plugin-obsidianmd --max-warnings 0` | Zero `innerHTML`, zero `eval`, zero global `app`, sentence-case UI copy |
-| Runtime E2E | Real Obsidian `v1.16.2` over CDP | All 267 commands run against fixture notes with zero console errors |
+| Runtime E2E | Real Obsidian `v1.16.2` over CDP | All 375 commands run against fixture notes with zero console errors |
 
 ## Companion starter vaults and guides
 
@@ -69,7 +71,9 @@ Every plugin stays free and MIT licensed. Ready-to-drop companion starter vaults
 - [Obsidian Bases Command OS](https://voidvera.com/starter-vaults/) with pre-wired `.base` views for projects, OKRs, sprints, CRM deals, and invoices
 - [Academic Research Citation Vault](https://voidvera.com/starter-vaults/) with CSL-YAML literature notes, BibTeX references, and manuscript templates
 - [Canvas Visual Thinking Studio](https://voidvera.com/starter-vaults/) with JSON Canvas 1.0 architecture, keynote, and mindmap boards
-- [10 Practical Obsidian Guides](https://voidvera.com/guides/) covering Bases workflows, JSON Canvas systems, academic BibTeX, and 10,000-note vault hygiene
+- [Engineering and DevOps Command Vault](https://voidvera.com/starter-vaults/) with `.base` views for incidents, ADRs, runbooks, services, and postmortems
+- [Solo Agency Operations Vault](https://voidvera.com/starter-vaults/) with `.base` views for clients, retainers, deliverables, invoices, and time logs
+- [20 Practical Obsidian Guides](https://voidvera.com/guides/) covering Bases workflows, JSON Canvas systems, academic BibTeX, and 10,000-note vault hygiene
 
 ## Quick beta testing with BRAT
 
@@ -81,5 +85,5 @@ https://github.com/void-vera/bases-milestone-roadmap
 
 ## Links
 
-- Full 84-plugin catalog, guides, and companion starter vaults at [voidvera.com](https://voidvera.com)
+- Full 120-plugin catalog, guides, and companion starter vaults at [voidvera.com](https://voidvera.com)
 - Support open-source MIT maintenance via [GitHub Sponsors](https://github.com/sponsors/void-vera)

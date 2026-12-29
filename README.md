@@ -1,28 +1,54 @@
-# Hi, I am Vera
+# void-vera
 
-I spend an unreasonable amount of time inside Obsidian vaults, tweaking `.base` views, refactoring YAML frontmatter, and measuring plugin startup latency down to the millisecond.
+```yaml
+---
+handle: void-vera
+home: https://voidvera.com
+sponsors: https://github.com/sponsors/void-vera
+focus: [obsidian-bases, json-canvas, academic-bibtex, vault-hygiene]
+bundle_ceiling_kb: 25
+telemetry_bytes: 0
+mobile_parity: true
+test_runtime: obsidian-v1.16.2-linux-cdp
+---
+```
 
-Home base and starter vaults live at [voidvera.com](https://voidvera.com).
+I build small, sharp, local-first Obsidian plugins and companion starter vaults. Most evenings end with me profiling `onload()` latency in milliseconds, untangling `.base` filter expressions, or writing behavioral tests for 10,000-note vaults with broken YAML frontmatter.
 
-## What I build
+Everything lives at [voidvera.com](https://voidvera.com).
 
-- Small, single-purpose Obsidian community plugins written in strict TypeScript
-- Obsidian Bases workflow utilities for roadmaps, formula inspection, rollups, and quick capture
-- Canvas layout and search tools for visual thinkers
-- Academic literature and citation hygiene tools for long-form research vaults
+## Vault architecture I build for
 
-## Engineering rules I stick to
+```text
+my-vault/
+├── 00-Bases/        -> roadmaps, formula audits, rollups, quick-capture forms
+├── 01-Canvas/       -> smart alignment, Mermaid bridges, cross-board search
+├── 02-Literature/   -> citation graphs, DOI normalization, reading queues
+└── 03-Hygiene/      -> schema lint, tag taxonomy, link-rot guards, snapshots
+```
 
-1. Local-first by default with zero telemetry and zero background network calls.
-2. Mobile and desktop parity (`isDesktopOnly: false`) with zero Node built-ins in production bundles.
-3. Sub-25 KB minified CommonJS bundles tested inside real Obsidian desktop builds before every release.
-4. Theme-safe CSS driven strictly by Obsidian custom properties so light and dark themes never break.
+## Non-negotiable engineering budgets
 
-## Featured release
+| Constraint | Target | Why it matters |
+| --- | --- | --- |
+| Minified `main.js` | Under `25 KB` | Keeps Obsidian cold startup snappy on huge vaults |
+| Node built-in imports | `0` (`isDesktopOnly: false`) | Same build runs cleanly on iOS, Android, macOS, Linux, and Windows |
+| Telemetry and network calls | `0` bytes | Your vault stays 100 percent local on your disk |
+| Official review lint | `0` warnings | Enforced with `eslint-plugin-obsidianmd --max-warnings 0` |
+| Theme CSS | CSS custom properties only | Zero hardcoded hex backgrounds breaking light or dark themes |
+| Live E2E check | Real Obsidian desktop | Every command executes inside Obsidian `v1.16.2` over CDP before tagging |
 
-- [bases-milestone-roadmap](https://github.com/void-vera/bases-milestone-roadmap) renders interactive horizontal milestone roadmaps from Obsidian Bases start and due date properties, computes schedule slack, and flags overdue deliverables (`18.0 KB`, MIT, mobile and desktop).
+## Live catalog and release cadence
+
+New plugins ship on a steady, human-paced schedule (one verified release every 72 hours) with measured bundle weight, cold-startup latency, and behavioral test counts recorded in every `CHANGELOG.md`.
+
+| Plugin | Focus | Bundle | Reach | Status |
+| --- | --- | --- | --- | --- |
+| [bases-milestone-roadmap](https://github.com/void-vera/bases-milestone-roadmap) | Obsidian Bases roadmaps and slack | `18.0 KB` | Mobile and Desktop | Live `v1.0.0` |
+| `bases-formula-inspector` | `.base` filter and formula linter | `17.9 KB` | Mobile and Desktop | Next in queue |
+| `academic-citation-graph` | Internal `@citekey` citation hubs | `18.4 KB` | Mobile and Desktop | Queued |
 
 ## Links
 
-- Website and companion starter vaults: [voidvera.com](https://voidvera.com)
-- Support open-source maintenance: [GitHub Sponsors](https://github.com/sponsors/void-vera)
+- Starter vaults and full documentation at [voidvera.com](https://voidvera.com)
+- Open-source support via [GitHub Sponsors](https://github.com/sponsors/void-vera)

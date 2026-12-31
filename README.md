@@ -88,3 +88,15 @@ https://github.com/void-vera/bases-milestone-roadmap
 
 - Full 200-plugin catalog, guides, and companion starter vaults at [voidvera.com](https://voidvera.com)
 - Support open-source MIT maintenance via [GitHub Sponsors](https://github.com/sponsors/void-vera)
+
+## Free Offline Browser Converters & Starter Vaults
+
+Four browser-only converters run locally with zero uploads and output clean `.base` YAML files and Markdown frontmatter:
+
+- [Dataview to Obsidian Bases Converter](https://voidvera.com/tools/dataview-to-bases/) for migrating Dataview `TABLE` and `LIST` queries.
+- [CSV to Obsidian Bases Converter](https://voidvera.com/tools/csv-to-bases/) for spreadsheets and typed property schemas.
+- [Notion to Obsidian Bases Converter](https://voidvera.com/tools/notion-to-bases/) for Notion database exports.
+- [Zotero BibTeX to Obsidian Bases Converter](https://voidvera.com/tools/zotero-bibtex-to-bases/) for `.bib` academic literature tables.
+
+Start immediately with the [Free Bases Lite Starter Vault ($0 ZIP)](https://voidvera.com/starter-vaults/void-vera-bases-lite-free-v1.0.0.zip), compare Bases vs Dataview and Notion at [voidvera.com/compare/](https://voidvera.com/compare/), explore [Academic Lab Vaults](https://voidvera.com/academic-lab/), or connect coding agents via [llms.txt](https://voidvera.com/llms.txt) and [MCP Server Card](https://voidvera.com/.well-known/mcp/server-card.json).
+
